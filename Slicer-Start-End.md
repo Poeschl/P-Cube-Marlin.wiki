@@ -32,7 +32,6 @@ G4 S60 ;Wait for heated bed
 G34 T0.25 ;Z-Align to target
 G29 L1 ;Load Mesh 1
 G29 J2 ;Position Mesh
-;G29 T ;Bed-Level
 M104 S{material_print_temperature} 
 G92 E0 ;Reset extruder
 G0 X5 Y10 Z1 F9000
